@@ -1,0 +1,54 @@
+.App {
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+h2 {
+  margin-bottom: 16px;
+  color: #333;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+h3 {
+  color: #495057;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+p {
+  line-height: 1.6;
+}
+
+.file-upload h3 {
+  color: #333;
+  font-weight: 600;
+}
+
+.file-upload p {
+  margin: 0;
+}
+
+/* Custom scrollbar for select dropdown */
+.select {
+  scrollbar-width: thin;
+  scrollbar-color: #667eea #f1f1f1;
+}
+
+.select::-webkit-scrollbar {
+  width: 8px;
+}
+
+.select::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+.select::-webkit-scrollbar-thumb {
+  background: #667eea;
+  border-radius: 4px;
+}
+
+.select::-webkit-scrollbar-thumb:hover {
+  background: #5a6fd8;
+}
