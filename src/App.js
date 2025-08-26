@@ -178,6 +178,34 @@ function App() {
               Export your workout data from Hevy as CSV and upload it here to start tracking your progress.
             </p>
             
+            <div style={{ 
+              background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)', 
+              padding: '20px', 
+              borderRadius: '12px', 
+              marginBottom: '20px',
+              color: 'white'
+            }}>
+              <h3 style={{ marginBottom: '12px', fontSize: '18px' }}>📋 How to Export Your Data:</h3>
+              <ol style={{ margin: 0, paddingLeft: '20px', lineHeight: '1.6' }}>
+                <li style={{ marginBottom: '8px' }}>
+                  <strong>Open Hevy App</strong> or go to <a 
+                    href="https://hevy.com/settings?export" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    style={{ color: '#FFD700', textDecoration: 'underline', fontWeight: '600' }}
+                  >
+                    https://hevy.com/settings?export
+                  </a>
+                </li>
+                <li style={{ marginBottom: '8px' }}>
+                  <strong>Export Data</strong> - Click "Export Data" to download your workout history as CSV
+                </li>
+                <li style={{ marginBottom: '8px' }}>
+                  <strong>Upload Here</strong> - Drag and drop the CSV file below or click to browse
+                </li>
+              </ol>
+            </div>
+            
             <div 
               className="file-upload"
               onDragOver={handleDragOver}
